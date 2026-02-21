@@ -1,0 +1,14 @@
+[project]
+name = "orchestrator-worker"
+version = "0.1.0"
+description = "Celery worker for AI Project Orchestrator"
+requires-python = ">=3.12"
+dependencies = [
+  "asyncpg>=0.30.0",
+  "celery>=5.4.0",
+  "openpyxl>=3.1.5",
+  "pydantic-settings>=2.10.0",
+  "redis>=6.4.0",
+  "sqlalchemy[asyncio]>=2.0.36",
+  "structlog>=25.0.0",
+]
